@@ -1,6 +1,6 @@
 # Hi, I'm Sagar  👋
 
-CSE (AIML) student at **Vishwakarma Institute of Technology, Pune**
+CSE student at **Vishwakarma Institute of Technology, Pune**
 📍 Pune, Maharashtra, India
 
 I like building things end to end: hardware, data pipelines, and clean interactive frontends.
