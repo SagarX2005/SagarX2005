@@ -1,4 +1,4 @@
-# Hi, I'm ghm 👋
+# Hi, I'm Sagar  👋
 
 CSE (AIML) student at **Vishwakarma Institute of Technology, Pune**
 📍 Pune, Maharashtra, India
